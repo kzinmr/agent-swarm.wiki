@@ -54,3 +54,21 @@
  3. OpenClawの設定ファイルに追加します
 
  Discord Botを作成済みの場合は、TokenとIDを教えてください。
+
+
+---
+
+Next Steps for Discord Integration:
+
+ 1. Discord bot setup - Create command handlers for:
+     - /spawn <task> - Start new agent
+     - /status [task-id] - Check progress
+     - /steer <task-id> <message> - Redirect agent
+     - /list - Show all active tasks
+     - /kill <task-id> - Stop agent
+     - /review <pr-number> - Run reviews
+ 2. Notification handlers for:
+     - PR ready for review
+     - CI passed/failed
+     - Agent errors
+     - Task completed
